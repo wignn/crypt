@@ -19,7 +19,7 @@ A professional, high-security file encryption utility written in Rust using ChaC
 
 ### Build from source
 ```bash
-git clone <repository-url>
+git clone https://github.com/wignn/crypt
 cd Crypt
 cargo build --release
 ```
