@@ -3,7 +3,7 @@ use clap::{Parser, Subcommand};
 
 #[derive(Parser)]
 #[command(name = "crypt")]
-#[command(version = "1.0.0")]
+#[command(version = "0.2.0")]
 #[command(author = "Secure File Encryption Tool")]
 #[command(about = "High-security file encryption and decryption utility", long_about = None)]
 #[command(after_help = "EXAMPLES:\n  \
