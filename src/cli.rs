@@ -69,6 +69,10 @@ pub enum Commands {
         /// containing key material rather than a password string.
         #[arg(short = 'f', long, default_value = "false")]
         key_file: bool,
+
+        /// Delete the original file after successful encryption
+        #[arg(short = 'd', long, default_value = "false")]
+        delete_old: bool,
     },
 
     /// Decrypt previously encrypted files
@@ -104,6 +108,10 @@ pub enum Commands {
         /// containing key material rather than a password string.
         #[arg(short = 'f', long, default_value = "false")]
         key_file: bool,
+
+        /// Delete the original file after successful decryption
+        #[arg(short = 'd', long, default_value = "false")]
+        delete_old: bool,
     },
 
     /// Generate a random 256-bit cryptographic key file
@@ -122,4 +130,3 @@ pub enum Commands {
         output: String,
     },
 }
-
